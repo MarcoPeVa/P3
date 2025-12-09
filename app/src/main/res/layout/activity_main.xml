@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lblA1Sexo"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"/>
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="15dp">
+
+            <RadioButton
+                android:id="@+id/rbHombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rbA1Hombre"
+                android:textSize="18sp"/>
+
+            <RadioButton
+                android:id="@+id/rbMujer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rbA1Mujer"
+                android:textSize="18sp"/>
+
+            <RadioButton
+                android:id="@+id/rbOtros"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rbA1Otros"
+                android:textSize="18sp"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnRevisarRB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btnA1chkrb"
+            android:backgroundTint="#2196F3"
+            android:layout_marginBottom="40dp"/>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCCCCC"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lblA1Internet"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"/>
+
+        <CheckBox
+            android:id="@+id/cbCasa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/chbA1Casa"
+            android:textSize="18sp"/>
+
+        <CheckBox
+            android:id="@+id/cbOficina"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/chbA1Oficina"
+            android:textSize="18sp"/>
+
+        <CheckBox
+            android:id="@+id/cbPublico"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/chbA1Publico"
+            android:textSize="18sp"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnRevisarCB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btnA1chkcb"
+            android:backgroundTint="#4CAF50"/>
+
+    </LinearLayout>
+</ScrollView>

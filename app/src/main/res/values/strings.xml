@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">P3 Checks y Radios</string>
+    <string name="lblA1Sexo">Seleccione su Sexo</string>
+    <string name="lblA1Internet">Tipo de Conexión</string>
+
+    <string name="btnA1chkrb">Verificar Sexo</string>
+    <string name="btnA1chkcb">Verificar Conexión</string>
+
+    <string name="rbA1Hombre">Hombre</string>
+    <string name="rbA1Mujer">Mujer</string>
+    <string name="rbA1Otros">Otros</string>
+
+    <string name="chbA1Casa">Internet Casa</string>
+    <string name="chbA1Oficina">Internet Oficina</string>
+    <string name="chbA1Publico">Internet Público</string>
+</resources>
